@@ -1,0 +1,2 @@
+This package is provided as a user-requested alert-bot template/reference implementation.
+The supplied Pine scripts remain subject to their own licenses/notices.
